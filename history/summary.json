@@ -4,17 +4,17 @@
     "url": "https://wemiller.com",
     "icon": "https://icons.duckduckgo.com/ip3/wemiller.com.ico",
     "slug": "blaine-s-portfolio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.82%",
+    "uptimeMonth": "99.86%",
     "uptimeYear": "99.83%",
     "time": 181,
-    "timeDay": 169,
-    "timeWeek": 199,
-    "timeMonth": 193,
-    "timeYear": 188,
+    "timeDay": 113,
+    "timeWeek": 152,
+    "timeMonth": 191,
+    "timeYear": 187,
     "dailyMinutesDown": {
       "2026-02-04": 16,
       "2026-02-17": 22,
@@ -47,7 +47,8 @@
       "2026-10-26": 46,
       "2026-10-28": 17,
       "2026-10-29": 22,
-      "2026-10-30": 39
+      "2026-10-30": 39,
+      "2026-11-28": 0
     }
   },
   {
@@ -62,8 +63,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
     "time": 526,
-    "timeDay": 1111,
-    "timeWeek": 1220,
+    "timeDay": 711,
+    "timeWeek": 1231,
     "timeMonth": 832,
     "timeYear": 649,
     "dailyMinutesDown": {
