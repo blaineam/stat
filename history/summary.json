@@ -6,14 +6,14 @@
     "slug": "blaine-s-portfolio",
     "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "99.50%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.85%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.86%",
     "uptimeYear": "99.83%",
     "time": 181,
-    "timeDay": 138,
-    "timeWeek": 153,
-    "timeMonth": 188,
+    "timeDay": 139,
+    "timeWeek": 157,
+    "timeMonth": 187,
     "timeYear": 187,
     "dailyMinutesDown": {
       "2026-02-04": 16,
@@ -47,8 +47,7 @@
       "2026-10-26": 46,
       "2026-10-28": 17,
       "2026-10-29": 22,
-      "2026-10-30": 39,
-      "2026-11-28": 7
+      "2026-10-30": 39
     }
   },
   {
@@ -62,11 +61,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
-    "time": 526,
-    "timeDay": 711,
-    "timeWeek": 1231,
-    "timeMonth": 832,
-    "timeYear": 649,
+    "time": 527,
+    "timeDay": 561,
+    "timeWeek": 1147,
+    "timeMonth": 851,
+    "timeYear": 651,
     "dailyMinutesDown": {
       "2026-09-06": 65,
       "2026-09-05": 764,
