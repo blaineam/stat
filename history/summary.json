@@ -6,9 +6,9 @@
     "slug": "blaine-s-portfolio",
     "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.53%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.83%",
     "time": 182,
     "timeDay": 218,
@@ -48,7 +48,7 @@
       "2026-10-28": 17,
       "2026-10-29": 22,
       "2026-10-30": 39,
-      "2026-12-01": 0,
+      "2026-12-01": 7,
       "2026-11-30": 0
     }
   },
