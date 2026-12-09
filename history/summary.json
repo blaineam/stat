@@ -57,22 +57,22 @@
     "url": "https://discipleschurch.com",
     "icon": "https://icons.duckduckgo.com/ip3/discipleschurch.com.ico",
     "slug": "disciples-church",
-    "status": "down",
+    "status": "up",
     "uptime": "99.95%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.01%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.84%",
-    "time": 541,
-    "timeDay": 293,
-    "timeWeek": 738,
-    "timeMonth": 873,
-    "timeYear": 667,
+    "time": 542,
+    "timeDay": 385,
+    "timeWeek": 719,
+    "timeMonth": 863,
+    "timeYear": 666,
     "dailyMinutesDown": {
       "2026-09-06": 65,
       "2026-09-05": 764,
       "2026-10-14": 18,
-      "2026-12-09": 0
+      "2026-12-09": 14
     }
   }
 ]
