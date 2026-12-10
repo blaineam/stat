@@ -11,9 +11,9 @@
     "uptimeMonth": "99.89%",
     "uptimeYear": "99.82%",
     "time": 183,
-    "timeDay": 187,
-    "timeWeek": 180,
-    "timeMonth": 195,
+    "timeDay": 301,
+    "timeWeek": 199,
+    "timeMonth": 198,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-02-04": 16,
@@ -59,20 +59,19 @@
     "slug": "disciples-church",
     "status": "up",
     "uptime": "99.95%",
-    "uptimeDay": "99.01%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
-    "time": 542,
-    "timeDay": 385,
-    "timeWeek": 719,
-    "timeMonth": 863,
-    "timeYear": 666,
+    "time": 544,
+    "timeDay": 569,
+    "timeWeek": 673,
+    "timeMonth": 868,
+    "timeYear": 669,
     "dailyMinutesDown": {
       "2026-09-06": 65,
       "2026-09-05": 764,
-      "2026-10-14": 18,
-      "2026-12-09": 14
+      "2026-10-14": 18
     }
   }
 ]
