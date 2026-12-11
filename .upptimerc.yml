@@ -13,7 +13,9 @@ sites:
       - 200
       - 201
       - 403
-  
+  - name: Shoutfetti
+    url: https://shoutfetti.wemiller.com/healthz
+    __dangerous__body_down_if_text_missing: '"ok":true'
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
