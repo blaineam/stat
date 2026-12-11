@@ -11,9 +11,9 @@
     "uptimeMonth": "99.89%",
     "uptimeYear": "99.82%",
     "time": 183,
-    "timeDay": 229,
-    "timeWeek": 204,
-    "timeMonth": 198,
+    "timeDay": 168,
+    "timeWeek": 194,
+    "timeMonth": 196,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-02-04": 16,
@@ -64,14 +64,32 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
     "time": 546,
-    "timeDay": 1054,
-    "timeWeek": 699,
-    "timeMonth": 880,
-    "timeYear": 672,
+    "timeDay": 825,
+    "timeWeek": 689,
+    "timeMonth": 869,
+    "timeYear": 671,
     "dailyMinutesDown": {
       "2026-09-06": 65,
       "2026-09-05": 764,
       "2026-10-14": 18
     }
+  },
+  {
+    "name": "Shoutfetti",
+    "url": "https://shoutfetti.wemiller.com/healthz",
+    "icon": "https://icons.duckduckgo.com/ip3/shoutfetti.wemiller.com.ico",
+    "slug": "shoutfetti",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 108,
+    "timeDay": 108,
+    "timeWeek": 108,
+    "timeMonth": 108,
+    "timeYear": 108,
+    "dailyMinutesDown": {}
   }
 ]
