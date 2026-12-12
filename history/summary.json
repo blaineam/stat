@@ -6,14 +6,14 @@
     "slug": "blaine-s-portfolio",
     "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "99.20%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.87%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.89%",
     "uptimeYear": "99.82%",
     "time": 183,
-    "timeDay": 146,
-    "timeWeek": 177,
-    "timeMonth": 191,
+    "timeDay": 153,
+    "timeWeek": 195,
+    "timeMonth": 193,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-02-04": 16,
@@ -49,8 +49,7 @@
       "2026-10-29": 22,
       "2026-10-30": 39,
       "2026-12-01": 47,
-      "2026-11-30": 0,
-      "2026-12-11": 12
+      "2026-11-30": 0
     }
   },
   {
@@ -64,11 +63,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
-    "time": 546,
-    "timeDay": 825,
-    "timeWeek": 689,
-    "timeMonth": 869,
-    "timeYear": 671,
+    "time": 548,
+    "timeDay": 700,
+    "timeWeek": 711,
+    "timeMonth": 868,
+    "timeYear": 673,
     "dailyMinutesDown": {
       "2026-09-06": 65,
       "2026-09-05": 764,
@@ -81,18 +80,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/shoutfetti.wemiller.com.ico",
     "slug": "shoutfetti",
     "status": "down",
-    "uptime": "4.87%",
-    "uptimeDay": "4.87%",
-    "uptimeWeek": "4.87%",
-    "uptimeMonth": "4.87%",
-    "uptimeYear": "4.87%",
-    "time": 215,
-    "timeDay": 215,
-    "timeWeek": 215,
-    "timeMonth": 215,
-    "timeYear": 215,
+    "uptime": "2.16%",
+    "uptimeDay": "2.16%",
+    "uptimeWeek": "2.16%",
+    "uptimeMonth": "2.16%",
+    "uptimeYear": "2.16%",
+    "time": 243,
+    "timeDay": 243,
+    "timeWeek": 243,
+    "timeMonth": 243,
+    "timeYear": 243,
     "dailyMinutesDown": {
-      "2026-12-11": 390
+      "2026-12-12": 6,
+      "2026-12-11": 899
     }
   }
 ]
