@@ -1,7 +1,7 @@
 url: https://shoutfetti.wemiller.com/healthz
-status: down
-code: 401
-responseTime: 112
-lastUpdated: 2026-12-15T02:55:23.623Z
+status: up
+code: 200
+responseTime: 521
+lastUpdated: 2026-12-15T03:09:46.883Z
 startTime: 2026-12-11T08:41:05.578Z
 generator: Upptime <https://github.com/upptime/upptime>
