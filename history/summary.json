@@ -79,23 +79,23 @@
     "url": "https://shoutfetti.wemiller.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/shoutfetti.wemiller.com.ico",
     "slug": "shoutfetti",
-    "status": "down",
-    "uptime": "11.34%",
-    "uptimeDay": "41.47%",
-    "uptimeWeek": "11.34%",
-    "uptimeMonth": "11.34%",
-    "uptimeYear": "11.34%",
-    "time": 257,
-    "timeDay": 268,
-    "timeWeek": 257,
-    "timeMonth": 257,
-    "timeYear": 257,
+    "status": "up",
+    "uptime": "11.31%",
+    "uptimeDay": "41.48%",
+    "uptimeWeek": "11.31%",
+    "uptimeMonth": "11.31%",
+    "uptimeYear": "11.31%",
+    "time": 261,
+    "timeDay": 271,
+    "timeWeek": 261,
+    "timeMonth": 261,
+    "timeYear": 261,
     "dailyMinutesDown": {
       "2026-12-14": 1048,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 899,
-      "2026-12-15": 0
+      "2026-12-15": 15
     }
   }
 ]
