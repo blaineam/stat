@@ -14,7 +14,7 @@ sites:
       - 201
       - 403
   - name: Shoutfetti
-    url: https://shoutfetti.wemiller.com/healthz
+    url: https://shoutfetti.wemiller.com/cp/healthz
     __dangerous__body_down_if_text_missing: '"ok":true'
 
 status-website:
