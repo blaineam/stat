@@ -4,16 +4,16 @@
     "url": "https://wemiller.com",
     "icon": "https://icons.duckduckgo.com/ip3/wemiller.com.ico",
     "slug": "blaine-s-portfolio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "99.82%",
     "time": 181,
-    "timeDay": 74,
-    "timeWeek": 127,
-    "timeMonth": 154,
+    "timeDay": 64,
+    "timeWeek": 124,
+    "timeMonth": 152,
     "timeYear": 184,
     "dailyMinutesDown": {
       "2026-02-04": 16,
@@ -50,7 +50,8 @@
       "2026-10-30": 39,
       "2026-12-01": 47,
       "2026-11-30": 0,
-      "2026-12-15": 21
+      "2026-12-15": 21,
+      "2026-12-25": 0
     }
   },
   {
@@ -80,17 +81,17 @@
     "url": "https://shoutfetti.wemiller.com/cp/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/shoutfetti.wemiller.com.ico",
     "slug": "shoutfetti",
-    "status": "up",
-    "uptime": "74.20%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "74.32%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "97.81%",
-    "uptimeMonth": "74.20%",
-    "uptimeYear": "74.20%",
-    "time": 228,
-    "timeDay": 176,
-    "timeWeek": 196,
-    "timeMonth": 228,
-    "timeYear": 228,
+    "uptimeMonth": "74.32%",
+    "uptimeYear": "74.32%",
+    "time": 225,
+    "timeDay": 142,
+    "timeWeek": 190,
+    "timeMonth": 225,
+    "timeYear": 225,
     "dailyMinutesDown": {
       "2026-12-14": 1048,
       "2026-12-13": 1440,
@@ -98,7 +99,8 @@
       "2026-12-11": 899,
       "2026-12-15": 21,
       "2026-12-19": 149,
-      "2026-12-18": 71
+      "2026-12-18": 71,
+      "2026-12-25": 0
     }
   }
 ]
